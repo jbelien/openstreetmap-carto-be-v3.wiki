@@ -1,0 +1,101 @@
+# Install a tileserver on Ubuntu 16.04
+
+## Requirements
+
+* Server with at least 4Go RAM
+* Ubuntu 16.04 (obviously)
+
+Just to be sure everything is up to date :
+
+    sudo apt update
+    sudo apt upgrade
+
+and restart your server :
+
+    sudo shutdown -r now
+
+## Installation
+
+### Install required softwares
+
+    sudo apt install libboost-all-dev git-core tar unzip wget bzip2 build-essential autoconf libtool libxml2-dev \
+      libgeos-dev libgeos++-dev libpq-dev libbz2-dev libproj-dev munin-node munin libprotobuf-c0-dev \
+      protobuf-c-compiler libfreetype6-dev libpng12-dev libtiff5-dev libicu-dev libgdal-dev libcairo-dev \
+      libcairomm-1.0-dev apache2 apache2-dev libagg-dev liblua5.2-dev ttf-unifont lua5.1 liblua5.1-dev libgeotiff-epsg
+
+    sudo apt-get install postgresql postgresql-contrib postgis postgresql-9.5-postgis-2.2
+
+### Create and set up a database
+
+Replace `<username>` by your username in the following commands.
+
+    sudo -u postgres -i
+
+    createuser <username>
+    createdb -E UTF8 -O <username> gis
+
+    psql gis
+    CREATE EXTENSION postgis;
+    ALTER TABLE geometry_columns OWNER TO <username>;
+    ALTER TABLE spatial_ref_sys OWNER TO <username>;
+    \q
+
+    exit
+
+### Install osm2pgsql
+
+    mkdir ~/src
+    cd ~/src
+    git clone git://github.com/openstreetmap/osm2pgsql.git
+    cd osm2pgsql
+
+    sudo apt install make cmake g++ libboost-dev libboost-system-dev libboost-filesystem-dev libexpat1-dev \
+      zlib1g-dev libbz2-dev libpq-dev libgeos-dev libgeos++-dev libproj-dev lua5.2 liblua5.2-dev
+
+    mkdir build && cd build
+    cmake ..
+
+    make
+
+    sudo make install
+
+### Install Mapnik
+
+    sudo apt-get install autoconf apache2-dev libtool libxml2-dev libbz2-dev libgeos-dev libgeos++-dev \
+      libproj-dev gdal-bin libgdal1-dev libmapnik-dev mapnik-utils python-mapnik
+
+To check if Mapnik is correctly installed :
+
+    python
+
+It'll reply with `>>>`.
+
+    import mapnik
+
+If it replies again with just `>>>` - that's good \o/.  
+Press control-d to exit the "python" prompt.
+
+### Install mod_tile and renderd
+
+[@SomeoneElseOSM](https://github.com/SomeoneElseOSM) made a fork of <https://github.com/openstreetmap/mod_tile> so it supports Ubuntu 16.04 ; that's that fork we'll use instead of OpenStreetMap original repository.
+
+    cd ~/src
+    git clone git://github.com/SomeoneElseOSM/mod_tile.git
+    cd mod_tile
+
+    ./autogen.sh
+
+    ./configure
+
+    make
+
+    sudo make install
+
+    sudo make install-mod_tile
+
+    sudo ldconfig
+
+
+
+***
+This page is based on <http://wiki.openstreetmap.org/wiki/User:SomeoneElse/Ubuntu_1604_tileserver_load> by [@SomeoneElseOSM](https://github.com/SomeoneElseOSM).
