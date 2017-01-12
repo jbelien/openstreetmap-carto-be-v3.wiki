@@ -95,6 +95,23 @@ Press control-d to exit the "python" prompt.
 
     sudo ldconfig
 
+## Loading data
+
+## Setting up the stylesheet
+
+## Configuration
+
+### Apache
+
+### renderd
+
+## Running
+
+### Running renderd for the first time
+
+### Running renderd in the background
+
+### Viewing tiles
 
 
 ***
