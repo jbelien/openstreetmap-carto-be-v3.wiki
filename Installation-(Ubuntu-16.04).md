@@ -10,7 +10,7 @@ Just to be sure everything is up to date :
     sudo apt update
     sudo apt upgrade
 
-and restart your server :
+And restart your server :
 
     sudo shutdown -r now
 
@@ -27,7 +27,7 @@ and restart your server :
 
 ### Create and set up a database
 
-Replace `<username>` by your username in the following commands.
+**Warning:** Replace `<username>` by **your** username in the following commands.
 
     sudo -u postgres -i
 
