@@ -179,7 +179,8 @@ Enable `mod_tile` and restart Apache :
 
 Set the correct number of threads : `num_threads=1`
 
-Add the following lines :
+Add the following lines :  
+Set the correct `URI` and `XML` path for each one.
 
     [osmbe]
     URI=/osmbe/
@@ -208,6 +209,15 @@ Add the following lines :
     MAXZOOM=20
     CORS=*
 
+Remove the following lines :
+
+    [ajt]
+    URI=/hot/
+    TILEDIR=/var/lib/mod_tile
+    XML=/home/ajtown/src/openstreetmap-carto-AJT/mapnik.xml
+    HOST=localhost
+    TILESIZE=256
+    MAXZOOM=20
 
 ## Running
 
