@@ -157,6 +157,11 @@ Add these lines to `tile.conf` :
         ModTileMissingRequestTimeout 30
     </IfModule>
 
+Enable `mod_tile` and restart Apache :
+
+    sudo a2enmod tile
+    sudo service apache2 restart
+
 ### renderd
 
 ## Running
