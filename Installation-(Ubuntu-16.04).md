@@ -23,7 +23,13 @@ And restart your server :
       protobuf-c-compiler libfreetype6-dev libpng12-dev libtiff5-dev libicu-dev libgdal-dev libcairo-dev \
       libcairomm-1.0-dev apache2 apache2-dev libagg-dev liblua5.2-dev ttf-unifont lua5.1 liblua5.1-dev libgeotiff-epsg
 
-    sudo apt-get install postgresql postgresql-contrib postgis postgresql-9.5-postgis-2.2
+    sudo aptinstall postgresql postgresql-contrib postgis postgresql-9.5-postgis-2.2
+
+    curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
+    sudo apt install nodejs
+    sudo npm install -g carto
+
+    sudo apt-get install python-yaml
 
 ### Create and set up a database
 
@@ -102,6 +108,21 @@ Press control-d to exit the "python" prompt.
     osm2pgsql --create --slim -C 2500 --number-processes 1 -S ~/src/openstreetmap-carto-be/openstreetmap-carto.style --multi-geometry ~/data/belgium-latest.osm.pbf
 
 ## Setting up the stylesheet
+
+Convert YAML to JSON :
+
+    python -c 'import sys, yaml, json; json.dump(yaml.safe_load(sys.stdin), sys.stdout, indent=4, separators=(",", ": "))' < project.mml > project.json.mml
+    python -c 'import sys, yaml, json; json.dump(yaml.safe_load(sys.stdin), sys.stdout, indent=4, separators=(",", ": "))' < project-fr.mml > project-fr.json.mml
+    python -c 'import sys, yaml, json; json.dump(yaml.safe_load(sys.stdin), sys.stdout, indent=4, separators=(",", ": "))' < project-nl.mml > project-nl.json.mml
+    python -c 'import sys, yaml, json; json.dump(yaml.safe_load(sys.stdin), sys.stdout, indent=4, separators=(",", ": "))' < project-de.mml > project-de.json.mml
+
+Compile JSON to Mapnik XML :
+
+    carto -a "3.0.0" project.json.mml > mapnik.xml
+    carto -a "3.0.0" project-fr.json.mml > mapnik-fr.xml
+    carto -a "3.0.0" project-nl.json.mml > mapnik-nl.xml
+    carto -a "3.0.0" project-de.json.mml > mapnik-de.xml
+
 
 ## Configuration
 
