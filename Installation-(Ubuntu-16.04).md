@@ -209,6 +209,15 @@ Set the correct `URI` and `XML` path for each one.
     MAXZOOM=20
     CORS=*
 
+    [osmbe-de]
+    URI=/osmbe-de/
+    TILEDIR=/var/lib/mod_tile
+    XML=/home/ubuntu/src/openstreetmap-carto-be/mapnik-de.xml
+    HOST=localhost
+    TILESIZE=256
+    MAXZOOM=20
+    CORS=*
+
 Remove the following lines :
 
     [ajt]
@@ -221,9 +230,33 @@ Remove the following lines :
 
 ## Running
 
-### Running renderd for the first time
+### Running renderd for the first time (test)
+
+Run `renderd` in the foreground so you can check everything is running as planned :
+
+    renderd -f -c /usr/local/etc/renderd.conf
+
+Go to <http://yourserveripaddress/hot/0/0/0.png> and if you see a map of the world everything is working great !
+
+Press `CTRL+C` to stop the foreground rendering process.
 
 ### Running renderd in the background
+
+    sudo cp ~/src/mod_tile/debian/renderd.init /etc/init.d/renderd
+    sudo chmod u+x /etc/init.d/renderd
+    sudo cp ~/src/mod_tile/debian/renderd.service /lib/systemd/system/
+
+You'll need to edit `renderd` to set **your** username in the `RUNASUSER` parameter :
+
+    sudo nano /etc/init.d/renderd
+
+Now you can start the new renderd service :
+
+    sudo /etc/init.d/renderd start
+
+To make it start automatically every time:
+
+    sudo systemctl enable renderd
 
 ### Viewing tiles
 
