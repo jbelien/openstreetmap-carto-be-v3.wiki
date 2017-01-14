@@ -44,8 +44,7 @@ And restart your server :
 
 ### Install osm2pgsql
 
-    mkdir ~/src
-    cd ~/src
+    mkdir ~/src && cd ~/src
     git clone git://github.com/openstreetmap/osm2pgsql.git
     cd osm2pgsql
 
@@ -96,6 +95,11 @@ Press control-d to exit the "python" prompt.
     sudo ldconfig
 
 ## Loading data
+
+    mkdir ~/data && cd ~/data
+    wget http://download.geofabrik.de/europe/belgium-latest.osm.pbf
+
+    osm2pgsql --create --slim -C 2500 --number-processes 1 -S ~/src/openstreetmap-carto-be/openstreetmap-carto.style --multi-geometry ~/data/belgium-latest.osm.pbf
 
 ## Setting up the stylesheet
 
