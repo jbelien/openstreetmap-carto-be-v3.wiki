@@ -260,6 +260,11 @@ To make it start automatically every time:
 
 ### Viewing tiles
 
+Coming soon !
+
+### Pre-Renderings tiles
+
+See [Pre Rendering (render_list)](https://github.com/jbelien/openstreetmap-carto-be/wiki/Pre-Rendering-(render_list))
 
 ***
 This page is based on <http://wiki.openstreetmap.org/wiki/User:SomeoneElse/Ubuntu_1604_tileserver_load> by [@SomeoneElseOSM](https://github.com/SomeoneElseOSM).
