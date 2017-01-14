@@ -31,9 +31,11 @@ And restart your server :
 
     sudo apt-get install python-yaml
 
+    sudo apt-get install fonts-noto-cjk fonts-noto-hinted fonts-noto-unhinted ttf-unifont
+
 ### Create and set up a database
 
-**Warning:** Replace `<username>` by **your** username in the following commands.
+**Warning:** Replace `<username>` by **your** username in the following command lines.
 
     sudo -u postgres -i
 
@@ -109,7 +111,7 @@ Press control-d to exit the "python" prompt.
 
     osm2pgsql --create --slim -C 2500 --number-processes 1 -S ~/src/openstreetmap-carto-be/openstreetmap-carto.style --multi-geometry ~/data/belgium-latest.osm.pbf
 
-### Naturel Earth
+### Natural Earth
 
     cd ~/src/openstreetmap-carto-be
     ./scripts/get-shapefiles.py
@@ -133,6 +135,15 @@ Compile JSON to Mapnik XML :
 ## Configuration
 
 ### Apache
+
+Create needed directories :  
+**Warning:** Replace `<username>` by **your** username in the following command lines.
+
+    sudo mkdir /var/lib/mod_tile
+    sudo chown <username> /var/lib/mod_tile
+
+    sudo mkdir /var/run/renderd
+    sudo chown <username> /var/run/renderd
 
 Create a new mod file :
 
