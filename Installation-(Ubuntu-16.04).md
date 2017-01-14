@@ -175,6 +175,40 @@ Enable `mod_tile` and restart Apache :
 
 ### renderd
 
+    sudo nano /usr/local/etc/renderd.conf
+
+Set the correct number of threads : `num_threads=1`
+
+Add the following lines :
+
+    [osmbe]
+    URI=/osmbe/
+    TILEDIR=/var/lib/mod_tile
+    XML=/home/ubuntu/src/openstreetmap-carto-be/mapnik.xml
+    HOST=localhost
+    TILESIZE=256
+    MAXZOOM=20
+    CORS=*
+
+    [osmbe-fr]
+    URI=/osmbe-fr/
+    TILEDIR=/var/lib/mod_tile
+    XML=/home/ubuntu/src/openstreetmap-carto-be/mapnik-fr.xml
+    HOST=localhost
+    TILESIZE=256
+    MAXZOOM=20
+    CORS=*
+
+    [osmbe-nl]
+    URI=/osmbe-nl/
+    TILEDIR=/var/lib/mod_tile
+    XML=/home/ubuntu/src/openstreetmap-carto-be/mapnik-nl.xml
+    HOST=localhost
+    TILESIZE=256
+    MAXZOOM=20
+    CORS=*
+
+
 ## Running
 
 ### Running renderd for the first time
