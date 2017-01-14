@@ -102,10 +102,17 @@ Press control-d to exit the "python" prompt.
 
 ## Loading data
 
+### Belgium
+
     mkdir ~/data && cd ~/data
     wget http://download.geofabrik.de/europe/belgium-latest.osm.pbf
 
     osm2pgsql --create --slim -C 2500 --number-processes 1 -S ~/src/openstreetmap-carto-be/openstreetmap-carto.style --multi-geometry ~/data/belgium-latest.osm.pbf
+
+### Naturel Earth
+
+    cd ~/src/openstreetmap-carto-be
+    ./scripts/get-shapefiles.py
 
 ## Setting up the stylesheet
 
@@ -123,10 +130,32 @@ Compile JSON to Mapnik XML :
     carto -a "3.0.0" project-nl.json.mml > mapnik-nl.xml
     carto -a "3.0.0" project-de.json.mml > mapnik-de.xml
 
-
 ## Configuration
 
 ### Apache
+
+Create a new mod file :
+
+    sudo nano /etc/apache2/mods-available/tile.load
+
+Add this line to `tile.load` :
+
+    LoadModule tile_module /usr/lib/apache2/modules/mod_tile.so
+
+Create a new mod configuration file :
+
+    sudo nano /etc/apache2/mods-available/tile.conf
+
+Add these lines to `tile.conf` :
+
+    <IfModule tile_module>
+        LoadTileConfigFile /usr/local/etc/renderd.conf
+        ModTileRenderdSocketName /var/run/renderd/renderd.sock
+        # Timeout before giving up for a tile to be rendered
+        ModTileRequestTimeout 0
+        # Timeout before giving up for a tile to be rendered that is otherwise missing
+        ModTileMissingRequestTimeout 30
+    </IfModule>
 
 ### renderd
 
