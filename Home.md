@@ -10,5 +10,6 @@
 
 ## Tile Usage Policy
 
-* English: <https://github.com/jbelien/openstreetmap-carto-be/wiki/Tile-Usage-Policy>
-* Français : <https://github.com/jbelien/openstreetmap-carto-be/wiki/Politique-d'utilisation-des-tuiles>
+* [English](https://github.com/jbelien/openstreetmap-carto-be/wiki/Tile-Usage-Policy)
+* [Français](https://github.com/jbelien/openstreetmap-carto-be/wiki/Politique-d'utilisation-des-tuiles)
+
