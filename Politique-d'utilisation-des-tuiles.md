@@ -1,3 +1,5 @@
+For English see [Tile Usage Policy](https://github.com/jbelien/openstreetmap-carto-be/wiki/Tile-Usage-Policy).
+
 # Exigences
 
 * Afficher clairement les attributions :
