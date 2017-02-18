@@ -1,4 +1,11 @@
-# OpenStreetMap Belgium Default
+# Styles
+
+* [default](#openstreetmap-belgium-default)
+* [french](#openstreetmap-belgium-french)
+* [dutch](#openstreetmap-belgium-dutch)
+* [german](#openstreetmap-belgium-german)
+
+## OpenStreetMap Belgium Default
 
     var attribution = new ol.control.Attribution({
       collapsible: false
@@ -20,7 +27,7 @@
       })
     });
 
-# OpenStreetMap Belgium French
+## OpenStreetMap Belgium French
 
     var attribution = new ol.control.Attribution({
       collapsible: false
@@ -42,7 +49,7 @@
       })
     });
 
-# OpenStreetMap Belgium Dutch
+## OpenStreetMap Belgium Dutch
 
     var attribution = new ol.control.Attribution({
       collapsible: false
@@ -64,7 +71,7 @@
       })
     });
 
-# OpenStreetMap Belgium German
+## OpenStreetMap Belgium German
 
     var attribution = new ol.control.Attribution({
       collapsible: false
