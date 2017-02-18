@@ -1,9 +1,9 @@
 # Styles
 
-* [default](#openstreetmap-belgium-default)
-* [french](#openstreetmap-belgium-french)
-* [dutch](#openstreetmap-belgium-dutch)
-* [german](#openstreetmap-belgium-german)
+* [Default](#openstreetmap-belgium-default)
+* [French - Français](#openstreetmap-belgium-french)
+* [Dutch - Nederlands](#openstreetmap-belgium-dutch)
+* [German - Deutsch](#openstreetmap-belgium-german)
 
 ## OpenStreetMap Belgium Default
 
