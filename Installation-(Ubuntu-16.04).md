@@ -260,7 +260,7 @@ To make it start automatically every time:
 
 ### Viewing tiles
 
-Coming soon !
+* [OpenLayers](https://github.com/jbelien/openstreetmap-carto-be/wiki/OpenLayers)
 
 ### Pre-Renderings tiles
 
