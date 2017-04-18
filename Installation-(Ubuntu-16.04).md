@@ -236,7 +236,7 @@ Run `renderd` in the foreground so you can check everything is running as planne
 
     renderd -f -c /usr/local/etc/renderd.conf
 
-Go to <http://yourserveripaddress/hot/0/0/0.png> and if you see a map of the world everything is working great !
+Go to <http://yourserveripaddress/osmbe/0/0/0.png> and if you see a map of the world everything is working great !
 
 Press `CTRL+C` to stop the foreground rendering process.
 
