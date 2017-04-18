@@ -23,7 +23,7 @@ And restart your server :
       protobuf-c-compiler libfreetype6-dev libpng12-dev libtiff5-dev libicu-dev libgdal-dev libcairo-dev \
       libcairomm-1.0-dev apache2 apache2-dev libagg-dev liblua5.2-dev ttf-unifont lua5.1 liblua5.1-dev libgeotiff-epsg
 
-    sudo aptinstall postgresql postgresql-contrib postgis postgresql-9.5-postgis-2.2
+    sudo apt install postgresql postgresql-contrib postgis postgresql-9.5-postgis-2.2
 
     curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
     sudo apt install nodejs
