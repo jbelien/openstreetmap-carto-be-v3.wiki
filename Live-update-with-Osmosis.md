@@ -12,3 +12,18 @@
     rm osmosis-latest.tgz
     chmod a+x bin/osmosis
 
+# Configuration
+
+Create a `configuration.txt` file in `~/src/osmosis` :
+
+    # The URL of the directory containing change files.
+    baseUrl=http://planet.openstreetmap.org/replication/minute
+
+    # The length of an extraction interval in seconds (3600 = 1 hour).
+    intervalLength=60
+
+    # Defines the maximum time interval in seconds to download in a single invocation.
+    # Setting to 0 disables this feature.
+    maxInterval = 3600
+
+# Usage
