@@ -10,20 +10,16 @@
     wget http://bretth.dev.openstreetmap.org/osmosis-build/osmosis-latest.tgz
     tar xvfz osmosis-latest.tgz
     rm osmosis-latest.tgz
-    chmod a+x bin/osmosis
+    chmod a+x ./bin/osmosis
 
 # Configuration
 
-Create a `configuration.txt` file in `~/src/osmosis` :
+    ./bin/osmosis --read-replication-interval-init workingDirectory=./.osmosis
 
-    # The URL of the directory containing change files.
-    baseUrl=https://planet.openstreetmap.org/replication/minute
-
-    # The length of an extraction interval in seconds (3600 = 1 hour).
-    intervalLength=60
-
-    # Defines the maximum time interval in seconds to download in a single invocation.
-    # Setting to 0 disables this feature.
-    maxInterval = 3600
+    cd ./osmosis
+    wget http://download.geofabrik.de/europe/belgium-updates/state.txt
+    cd ..
 
 # Usage
+
+    ./bin/osmosis --read-replication-interval workingDirectory=./.osmosis --simplify-change --write-xml-change changes.osc.gz 
