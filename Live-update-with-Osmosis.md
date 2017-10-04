@@ -17,7 +17,7 @@
 Create a `configuration.txt` file in `~/src/osmosis` :
 
     # The URL of the directory containing change files.
-    baseUrl=http://planet.openstreetmap.org/replication/minute
+    baseUrl=https://planet.openstreetmap.org/replication/minute
 
     # The length of an extraction interval in seconds (3600 = 1 hour).
     intervalLength=60
