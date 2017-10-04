@@ -14,7 +14,9 @@
 
 # Configuration
 
-    ./bin/osmosis --read-replication-interval-init workingDirectory=./.osmosis
+    mkdir ./live
+
+    ./bin/osmosis --read-replication-interval-init workingDirectory=./live
 
     cd ./osmosis
     wget http://download.geofabrik.de/europe/belgium-updates/state.txt
@@ -22,4 +24,4 @@
 
 # Usage
 
-    ./bin/osmosis --read-replication-interval workingDirectory=./.osmosis --simplify-change --write-xml-change changes.osc.gz 
+    ./bin/osmosis --read-replication-interval workingDirectory=./live --simplify-change --write-xml-change ./live/changes.osc.gz 
