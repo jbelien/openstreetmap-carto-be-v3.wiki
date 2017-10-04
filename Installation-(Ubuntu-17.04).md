@@ -112,7 +112,7 @@ Press control-d to exit the "python" prompt.
     mkdir ~/data && cd ~/data
     wget http://download.geofabrik.de/europe/belgium-latest.osm.pbf
 
-    osm2pgsql --create --database gis --slim -C 2500 --number-processes 1 -S ~/openstreetmap-carto-be/openstreetmap-carto.style --multi-geometry ~/data/belgium-latest.osm.pbf
+    osm2pgsql --create --database gis --slim -C 2500 --number-processes 1 -S ~/openstreetmap-carto-be/openstreetmap-carto.style --multi-geometry --hstore ~/data/belgium-latest.osm.pbf
 
 ### Natural Earth
 
@@ -184,7 +184,7 @@ Add the following lines (set the correct `URI` and `XML` path for each one) :
     [osmbe]
     URI=/osmbe/
     TILEDIR=/var/lib/mod_tile
-    XML=/home/ubuntu/src/openstreetmap-carto-be/mapnik.xml
+    XML=/home/ubuntu/openstreetmap-carto-be/mapnik.xml
     HOST=localhost
     TILESIZE=256
     MAXZOOM=20
@@ -199,3 +199,15 @@ Remove the following lines :
     HOST=localhost
     TILESIZE=256
     MAXZOOM=20
+
+## Running
+
+### Running renderd for the first time (test)
+
+Run `renderd` in the foreground so you can check everything is running as planned :
+
+    renderd -f -c /usr/local/etc/renderd.conf
+
+Go to <http://yourserveripaddress/osmbe/0/0/0.png> and if you see a map of the world everything is working great !
+
+Press `CTRL+C` to stop the foreground rendering process.
