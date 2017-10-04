@@ -113,7 +113,9 @@ Press control-d to exit the "python" prompt.
     mkdir ~/data && cd ~/data
     wget http://download.geofabrik.de/europe/belgium-latest.osm.pbf
 
-    osm2pgsql --create --database gis --slim -C 2500 --number-processes 2 -S ~/openstreetmap-carto-be/openstreetmap-carto.style --multi-geometry --hstore ~/data/belgium-latest.osm.pbf
+    osm2pgsql --database gis --slim --cache 2500 --number-processes 2 --multi-geometry --hstore \
+      --style ~/openstreetmap-carto-be/openstreetmap-carto.style \
+      --create ~/data/belgium-latest.osm.pbf
 
 ### Natural Earth
 
