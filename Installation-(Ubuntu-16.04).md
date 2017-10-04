@@ -44,7 +44,6 @@ And restart your server :
 
     psql gis
     CREATE EXTENSION postgis;
-    CREATE EXTENSION hstore;
     ALTER TABLE geometry_columns OWNER TO <username>;
     ALTER TABLE spatial_ref_sys OWNER TO <username>;
     \q
@@ -110,7 +109,7 @@ Press control-d to exit the "python" prompt.
     mkdir ~/data && cd ~/data
     wget http://download.geofabrik.de/europe/belgium-latest.osm.pbf
 
-    osm2pgsql --create --slim -C 2500 --number-processes 1 -S ~/openstreetmap-carto-be/openstreetmap-carto.style --multi-geometry ~/data/belgium-latest.osm.pbf
+    osm2pgsql --create --slim -C 2500 --number-processes 1 -S ~/src/openstreetmap-carto-be/openstreetmap-carto.style --multi-geometry ~/data/belgium-latest.osm.pbf
 
 ### Natural Earth
 
