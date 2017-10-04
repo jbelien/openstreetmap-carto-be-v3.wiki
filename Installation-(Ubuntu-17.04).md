@@ -212,3 +212,32 @@ Run `renderd` in the foreground so you can check everything is running as planne
 Go to <http://yourserveripaddress/osmbe/0/0/0.png> and if you see a map of the world everything is working great !
 
 Press `CTRL+C` to stop the foreground rendering process.
+
+### Running renderd in the background
+
+    sudo cp ~/src/mod_tile/debian/renderd.init /etc/init.d/renderd
+    sudo chmod u+x /etc/init.d/renderd
+    sudo cp ~/src/mod_tile/debian/renderd.service /lib/systemd/system/
+
+You'll need to edit `renderd` to set **your** username in the `RUNASUSER` parameter :
+
+    sudo nano /etc/init.d/renderd
+
+Now you can start the new renderd service :
+
+    sudo /etc/init.d/renderd start
+
+To make it start automatically every time:
+
+    sudo systemctl enable renderd
+
+### Viewing tiles
+
+* [OpenLayers](https://github.com/jbelien/openstreetmap-carto-be/wiki/OpenLayers)
+
+### Pre-Renderings tiles
+
+See [Pre Rendering (render_list)](https://github.com/jbelien/openstreetmap-carto-be/wiki/Pre-Rendering-(render_list))
+
+***
+This page is based on <http://wiki.openstreetmap.org/wiki/User:SomeoneElse/Ubuntu_1604_tileserver_load> by [@SomeoneElseOSM](https://github.com/SomeoneElseOSM).
