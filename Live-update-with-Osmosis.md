@@ -42,3 +42,9 @@ Replace `http://planet.openstreetmap.org/replication/minute` by `http://download
 ## Render tiles that need to be updated
 
     cat ./live/expire.list | ~/src/mod_tile/render_expired --map=osm --min-zoom=10 > /dev/null
+
+# References
+
+- <http://wiki.openstreetmap.org/wiki/Osmosis>
+- <http://wiki.openstreetmap.org/wiki/HowTo_minutely_hstore>
+- <http://wiki.openstreetmap.org/wiki/Tile_expire_methods>
