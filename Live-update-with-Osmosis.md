@@ -18,7 +18,7 @@
 
     ./bin/osmosis --read-replication-interval-init workingDirectory=./live
 
-    cd ./osmosis
+    cd ./live
     wget http://download.geofabrik.de/europe/belgium-updates/state.txt
     cd ..
 
