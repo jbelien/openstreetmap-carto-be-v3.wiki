@@ -1,5 +1,8 @@
 # Install a tileserver on Ubuntu 16.04
 
+> **Warning:** These instructions were written for version 3 of "openstreetmap-carto".  
+> Please check [instructions for version 4](https://github.com/jbelien/openstreetmap-carto-be/wiki/Installation-(Ubuntu-17.04)) with Ubuntu 17.04
+
 ## Requirements
 
 * Server with at least 4Go RAM
