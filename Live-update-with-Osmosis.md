@@ -22,6 +22,8 @@
     wget http://download.geofabrik.de/europe/belgium-updates/state.txt
     cd ..
 
+Edit `~/src/osmosis/live/configuration` file : replace `http://planet.openstreetmap.org/replication/minute` by `http://download.geofabrik.de/europe/belgium-update` for parameter `baseUrl`
+
 # Usage
 
     ./bin/osmosis --read-replication-interval workingDirectory=./live --simplify-change --write-xml-change ./live/changes.osc.gz 
