@@ -38,3 +38,7 @@ Replace `http://planet.openstreetmap.org/replication/minute` by `http://download
       --style ~/openstreetmap-carto-be/openstreetmap-carto.style \
       --append ./live/changes.osc.gz \
       --expire-output ./live/expire.list
+
+## Render tiles that need to be updated
+
+    cat ./live/expire.list | ~/src/mod_tile/render_expired --map=osm --min-zoom=10 > /dev/null
