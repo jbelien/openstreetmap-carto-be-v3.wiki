@@ -131,9 +131,9 @@ Press control-d to exit the "python" prompt.
 
 ## Configuration
 
-### Apache
-
 **Warning:** Replace `<username>` by **your** username in the following command lines.
+
+### Apache
 
 Create needed directories :
 
@@ -170,3 +170,32 @@ Enable `mod_tile` and restart Apache :
 
     sudo a2enmod tile
     sudo systemctl restart apache2
+
+### renderd
+
+Edit `renderd.conf` file :
+
+    sudo nano /usr/local/etc/renderd.conf
+
+Set the correct number of threads : `num_threads=1`
+
+Add the following lines (set the correct `URI` and `XML` path for each one) : 
+
+    [osmbe]
+    URI=/osmbe/
+    TILEDIR=/var/lib/mod_tile
+    XML=/home/ubuntu/src/openstreetmap-carto-be/mapnik.xml
+    HOST=localhost
+    TILESIZE=256
+    MAXZOOM=20
+    CORS=*
+
+Remove the following lines :
+
+    [ajt]
+    URI=/hot/
+    TILEDIR=/var/lib/mod_tile
+    XML=/home/ajtown/src/openstreetmap-carto-AJT/mapnik.xml
+    HOST=localhost
+    TILESIZE=256
+    MAXZOOM=20
