@@ -128,3 +128,45 @@ Press control-d to exit the "python" prompt.
 ### Compile JSON to Mapnik XML
 
     carto project.json.mml > mapnik.xml
+
+## Configuration
+
+### Apache
+
+**Warning:** Replace `<username>` by **your** username in the following command lines.
+
+Create needed directories :
+
+    sudo mkdir /var/lib/mod_tile
+    sudo chown <username> /var/lib/mod_tile
+
+    sudo mkdir /var/run/renderd
+    sudo chown <username> /var/run/renderd
+
+Create a new mod file :
+
+    sudo nano /etc/apache2/mods-available/tile.load
+
+Add this line to `tile.load` :
+
+    LoadModule tile_module /usr/lib/apache2/modules/mod_tile.so
+
+Create a new mod configuration file :
+
+    sudo nano /etc/apache2/mods-available/tile.conf
+
+Add these lines to `tile.conf` :
+
+    <IfModule tile_module>
+        LoadTileConfigFile /usr/local/etc/renderd.conf
+        ModTileRenderdSocketName /var/run/renderd/renderd.sock
+        # Timeout before giving up for a tile to be rendered
+        ModTileRequestTimeout 0
+        # Timeout before giving up for a tile to be rendered that is otherwise missing
+        ModTileMissingRequestTimeout 30
+    </IfModule>
+
+Enable `mod_tile` and restart Apache :
+
+    sudo a2enmod tile
+    sudo systemctl restart apache2
