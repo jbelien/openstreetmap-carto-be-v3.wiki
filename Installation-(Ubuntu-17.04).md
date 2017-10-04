@@ -3,7 +3,7 @@
 ## Requirements
 
 * Server with at least 4Go RAM
-* Ubuntu 16.04 (obviously)
+* Ubuntu 17.04 (obviously)
 
 Just to be sure everything is up to date :
 
@@ -104,3 +104,12 @@ Press control-d to exit the "python" prompt.
     sudo make install-mod_tile
 
     sudo ldconfig
+
+## Loading data
+
+### Belgium
+
+    mkdir ~/data && cd ~/data
+    wget http://download.geofabrik.de/europe/belgium-latest.osm.pbf
+
+    osm2pgsql --create --database gis --slim -C 2500 --number-processes 1 -S ~/openstreetmap-carto-be/openstreetmap-carto.style --multi-geometry ~/data/belgium-latest.osm.pbf
