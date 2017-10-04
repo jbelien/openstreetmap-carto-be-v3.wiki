@@ -113,7 +113,7 @@ Press control-d to exit the "python" prompt.
     mkdir ~/data && cd ~/data
     wget http://download.geofabrik.de/europe/belgium-latest.osm.pbf
 
-    osm2pgsql --create --database gis --slim -C 2500 --number-processes 1 -S ~/openstreetmap-carto-be/openstreetmap-carto.style --multi-geometry --hstore ~/data/belgium-latest.osm.pbf
+    osm2pgsql --create --database gis --slim -C 2500 --number-processes 2 -S ~/openstreetmap-carto-be/openstreetmap-carto.style --multi-geometry --hstore ~/data/belgium-latest.osm.pbf
 
 ### Natural Earth
 
@@ -178,7 +178,7 @@ Edit `renderd.conf` file :
 
     sudo nano /usr/local/etc/renderd.conf
 
-Set the correct number of threads : `num_threads=1`
+Set the correct number of threads : `num_threads=2`
 
 Add the following lines (set the correct `URI` and `XML` path for each one) : 
 
