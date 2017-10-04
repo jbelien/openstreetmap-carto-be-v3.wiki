@@ -42,3 +42,65 @@ And restart your server :
     sudo apt install fonts-noto-cjk fonts-noto-hinted fonts-noto-unhinted ttf-unifont
 
 ### Create and set up a database
+
+**Warning:** Replace `<username>` by **your** username in the following command lines.
+
+    sudo -u postgres -i
+
+    createuser <username>
+    createdb -E UTF8 -O <username> gis
+
+    psql gis
+    CREATE EXTENSION postgis;
+    ALTER TABLE geometry_columns OWNER TO <username>;
+    ALTER TABLE spatial_ref_sys OWNER TO <username>;
+    \q
+
+    exit
+
+### Install osm2pgsql
+
+    mkdir ~/src && cd ~/src
+    git clone git://github.com/openstreetmap/osm2pgsql.git
+    cd osm2pgsql
+
+    mkdir build && cd build
+    cmake ..
+
+    make
+
+    sudo make install
+
+### Install Mapnik
+
+    sudo apt install gdal-bin libmapnik-dev mapnik-utils python-mapnik
+
+To check if Mapnik is correctly installed :
+
+    python
+
+It'll reply with `>>>`.
+
+    import mapnik
+
+If it replies again with just `>>>` - that's good \o/.  
+Press control-d to exit the "python" prompt.
+
+### Install mod_tile and renderd
+
+[@SomeoneElseOSM](https://github.com/SomeoneElseOSM) made a fork of <https://github.com/openstreetmap/mod_tile> so it supports Ubuntu 16.04 ; that's that fork we'll use instead of OpenStreetMap original repository.
+
+    cd ~/src
+    git clone git://github.com/SomeoneElseOSM/mod_tile.git
+    cd mod_tile
+
+    ./autogen.sh
+
+    ./configure
+
+    make
+
+    sudo make install
+    sudo make install-mod_tile
+
+    sudo ldconfig
