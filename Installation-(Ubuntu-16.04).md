@@ -18,8 +18,8 @@ And restart your server :
 
 ### Install required softwares
 
-    sudo apt install libboost-all-dev git-core tar unzip wget bzip2 build-essential autoconf libtool libxml2-dev \
-      libgeos-dev libgeos++-dev libpq-dev libbz2-dev libproj-dev munin-node munin libprotobuf-c0-dev \
+    sudo apt install cmake libboost-all-dev git-core tar unzip wget bzip2 build-essential autoconf libtool \
+      libgeos-dev libgeos++-dev libpq-dev libbz2-dev libproj-dev munin-node munin libprotobuf-c0-dev libxml2-dev \
       protobuf-c-compiler libfreetype6-dev libpng12-dev libtiff5-dev libicu-dev libgdal-dev libcairo-dev \
       libcairomm-1.0-dev apache2 apache2-dev libagg-dev liblua5.2-dev ttf-unifont lua5.1 liblua5.1-dev libgeotiff-epsg
 
@@ -44,6 +44,7 @@ And restart your server :
 
     psql gis
     CREATE EXTENSION postgis;
+    CREATE EXTENSION hstore;
     ALTER TABLE geometry_columns OWNER TO <username>;
     ALTER TABLE spatial_ref_sys OWNER TO <username>;
     \q
