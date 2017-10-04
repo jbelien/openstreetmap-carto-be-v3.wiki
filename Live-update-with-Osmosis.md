@@ -22,7 +22,9 @@
     wget http://download.geofabrik.de/europe/belgium-updates/state.txt
     cd ..
 
-Edit `~/src/osmosis/live/configuration` file : replace `http://planet.openstreetmap.org/replication/minute` by `http://download.geofabrik.de/europe/belgium-update` for parameter `baseUrl`
+Edit `~/src/osmosis/live/configuration` file :  
+
+Replace `http://planet.openstreetmap.org/replication/minute` by `http://download.geofabrik.de/europe/belgium-update` for parameter `baseUrl`
 
 # Usage
 
