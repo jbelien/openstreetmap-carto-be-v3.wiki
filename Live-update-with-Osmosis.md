@@ -28,4 +28,10 @@ Replace `http://planet.openstreetmap.org/replication/minute` by `http://download
 
 # Usage
 
+## Download changes
+
     ./bin/osmosis --read-replication-interval workingDirectory=./live --simplify-change --write-xml-change ./live/changes.osc.gz 
+
+## Apply changes to database
+
+    osm2pgsql --database gis --slim -C 2500 --number-processes 2 -S ~/openstreetmap-carto-be/openstreetmap-carto.style --multi-geometry --hstore --append ./live/changes.osc.gz
