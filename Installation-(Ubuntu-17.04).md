@@ -118,3 +118,13 @@ Press control-d to exit the "python" prompt.
 
     cd ~/openstreetmap-carto-be
     ./scripts/get-shapefiles.py
+
+## Setting up the stylesheet
+
+### Convert YAML to JSON
+
+    python -c 'import sys, yaml, json; json.dump(yaml.safe_load(sys.stdin), sys.stdout, indent=4, separators=(",", ": "))' < project.mml > project.json.mml
+
+### Compile JSON to Mapnik XML
+
+    carto project.json.mml > mapnik.xml
