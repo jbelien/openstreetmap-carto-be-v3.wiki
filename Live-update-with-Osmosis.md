@@ -34,4 +34,7 @@ Replace `http://planet.openstreetmap.org/replication/minute` by `http://download
 
 ## Apply changes to database
 
-    osm2pgsql --database gis --slim -C 2500 --number-processes 2 -S ~/openstreetmap-carto-be/openstreetmap-carto.style --multi-geometry --hstore --append ./live/changes.osc.gz
+    osm2pgsql --database gis --slim --cache 2500 --number-processes 2 --multi-geometry --hstore \
+      --style ~/openstreetmap-carto-be/openstreetmap-carto.style \
+      --append ./live/changes.osc.gz
+      --expire-output ./live/expire.list
