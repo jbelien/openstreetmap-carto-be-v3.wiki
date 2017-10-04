@@ -39,7 +39,7 @@ And restart your server :
 
 ### Install fonts
 
-    sudo apt install fonts-noto-cjk fonts-noto-hinted fonts-noto-unhinted ttf-unifont
+    sudo apt install fonts-noto-cjk fonts-noto-hinted fonts-noto-unhinted fonts-hanazono ttf-unifont
 
 ### Create and set up a database
 
