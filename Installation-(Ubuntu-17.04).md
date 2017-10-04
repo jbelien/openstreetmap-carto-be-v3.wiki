@@ -170,7 +170,7 @@ Add these lines to `tile.conf` :
 Enable `mod_tile` and restart Apache :
 
     sudo a2enmod tile
-    sudo systemctl restart apache2
+    sudo service apache2 restart
 
 ### renderd
 
@@ -223,9 +223,13 @@ You'll need to edit `renderd` to set **your** username in the `RUNASUSER` parame
 
     sudo nano /etc/init.d/renderd
 
-Now you can start the new renderd service :
+Reload list of services :
 
-    sudo /etc/init.d/renderd start
+    sudo systemctl daemon-reload
+
+Now you can start the new `renderd` service :
+
+    sudo service renderd start
 
 To make it start automatically every time:
 
