@@ -30,18 +30,19 @@ Replace `http://planet.openstreetmap.org/replication/minute` by `http://download
 
 ## Download changes
 
-    ./bin/osmosis --read-replication-interval workingDirectory=./live --simplify-change --write-xml-change ./live/changes.osc.gz 
+    mkdir ./live/$(date +%Y%m%d)
+    ./bin/osmosis --read-replication-interval workingDirectory=./live --simplify-change --write-xml-change ./live/$(date +%Y%m%d)/changes.osc.gz 
 
 ## Apply changes to database
 
     osm2pgsql --database gis --slim --cache 2500 --number-processes 2 --multi-geometry --hstore \
       --style ~/openstreetmap-carto-be/openstreetmap-carto.style \
-      --append ./live/changes.osc.gz \
-      --expire-tiles 7-15 --expire-output ./live/expire.list
+      --append ./live/$(date +%Y%m%d)/changes.osc.gz \
+      --expire-tiles 7-15 --expire-output ./live/$(date +%Y%m%d)/expire.list
 
 ## Render tiles that need to be updated
 
-    cat ./live/expire.list | ~/src/mod_tile/render_expired --map=osm --min-zoom=10 > /dev/null
+    cat ./live/$(date +%Y%m%d)/expire.list | ~/src/mod_tile/render_expired --map=osm --min-zoom=10 > /dev/null
 
 # References
 
