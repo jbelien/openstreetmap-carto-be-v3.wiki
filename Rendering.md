@@ -22,6 +22,7 @@ Those coordinates came from <https://openlayers.org/en/latest/examples/canvas-ti
 
 ## osmbe
 ```
+render_list -m osmbe -a -z  0 -Z  6 -s /var/run/renderd/renderd.sock
 render_list -m osmbe -a -z  7 -Z  7 -x     64 -X     66 -y    42 -Y    43 -s /var/run/renderd/renderd.sock
 render_list -m osmbe -a -z  8 -Z  8 -x    129 -X    132 -y    84 -Y    87 -s /var/run/renderd/renderd.sock
 render_list -m osmbe -a -z  9 -Z  9 -x    258 -X    265 -y   169 -Y   175 -s /var/run/renderd/renderd.sock
