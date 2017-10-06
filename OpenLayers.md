@@ -1,5 +1,3 @@
-# OpenStreetMap Belgium Default
-
     var attribution = new ol.control.Attribution({
       collapsible: false
     });
