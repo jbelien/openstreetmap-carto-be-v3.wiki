@@ -6,7 +6,7 @@
 
 ## Rendering
 
-* [Pre-Rendering for Belgium with `render_list`](https://github.com/jbelien/openstreetmap-carto-be/wiki/Pre-Rendering-(render_list))
+* [Pre-Rendering for Belgium with `render_list`](https://github.com/jbelien/openstreetmap-carto-be/wiki/Rendering)
 
 ## Tile Usage Policy
 
