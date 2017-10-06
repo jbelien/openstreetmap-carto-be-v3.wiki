@@ -1,11 +1,4 @@
-# Styles
-
-* [Default](#openstreetmap-belgium-default)
-* [French - Français](#openstreetmap-belgium-french)
-* [Dutch - Nederlands](#openstreetmap-belgium-dutch)
-* [German - Deutsch](#openstreetmap-belgium-german)
-
-## OpenStreetMap Belgium Default
+# OpenStreetMap Belgium Default
 
     var attribution = new ol.control.Attribution({
       collapsible: false
