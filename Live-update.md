@@ -38,9 +38,9 @@ Replace `http://planet.openstreetmap.org/replication/minute` by `http://download
     osm2pgsql --database gis --slim --cache 2500 --number-processes 2 --multi-geometry --hstore \
       --style ~/openstreetmap-carto-be/openstreetmap-carto.style \
       --append ./live/$(date +%Y%m%d)/changes.osc.gz \
-      --expire-tiles 7-15 --expire-output ./live/$(date +%Y%m%d)/expire.list
+      --expire-tiles 12-15 --expire-output ./live/$(date +%Y%m%d)/expire.list
 
-## Render tiles that need to be updated
+## Render tiles that need to be updated (zoom level >= 12)
 
 ### osmbe
 
