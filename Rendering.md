@@ -26,6 +26,8 @@ Just replace `osmbe` by `osmbe-fr`, `osmbe-nl` or `osmbe-de` to render localized
 
 # Usage
 
+## render_list
+
 ```
 Usage: render_list [OPTION] ...
  -a, --all render all tiles in given zoom level range instead of reading from STDIN
