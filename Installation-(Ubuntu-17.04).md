@@ -190,7 +190,7 @@ Add the following lines (set the correct `URI` and `XML` path for each one) :
     XML=/home/ubuntu/openstreetmap-carto-be/mapnik.xml
     HOST=localhost
     TILESIZE=256
-    MAXZOOM=20
+    MAXZOOM=18
     CORS=*
 
 Remove the following lines :
