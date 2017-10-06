@@ -42,7 +42,7 @@ Replace `http://planet.openstreetmap.org/replication/minute` by `http://download
 
 ## Render tiles that need to be updated
 
-    cat ./live/$(date +%Y%m%d)/expire.list | ~/src/mod_tile/render_expired --num-threads=2 --map=osmbe --min-zoom=10 > /dev/null
+    cat ./live/$(date +%Y%m%d)/expire.list | ~/src/mod_tile/render_expired --num-threads=2 --map=osmbe --min-zoom=12 > /dev/null
 
 # References
 
