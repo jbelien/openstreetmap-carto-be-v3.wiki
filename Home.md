@@ -17,8 +17,8 @@
 
 * [OpenLayers](https://github.com/jbelien/openstreetmap-carto-be/wiki/OpenLayers)
 
-## Archives
+> ## Archives
 
-### Installation v3
+> ### Installation v3
 
-* [Ubuntu 16.04](https://github.com/jbelien/openstreetmap-carto-be/wiki/Installation-(Ubuntu-16.04))
+> * [Ubuntu 16.04](https://github.com/jbelien/openstreetmap-carto-be/wiki/Installation-(Ubuntu-16.04))
