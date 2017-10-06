@@ -1,21 +1,3 @@
-```
-Usage: render_list [OPTION] ...
- -a, --all render all tiles in given zoom level range instead of reading from STDIN
- -f, --force render tiles even if they seem current
- -m, --map=MAP render tiles in this map (defaults to 'default')
- -l, --max-load=LOAD sleep if load is this high (defaults to 5)
- -s, --socket=SOCKET unix domain socket name for contacting renderd
- -n, --num-threads=N the number of parallel request threads (default 1)
- -t, --tile-dir tile cache directory (defaults to '/var/lib/mod_tile')
- -z, --min-zoom=ZOOM filter input to only render tiles greater or equal to this zoom level (default is 0)
- -Z, --max-zoom=ZOOM filter input to only render tiles less than or equal to this zoom level (default is 18)
-
- -x, --min-x=X minimum X tile coordinate
- -X, --max-x=X maximum X tile coordinate
- -y, --min-y=Y minimum Y tile coordinate
- -Y, --max-y=Y maximum Y tile coordinate
-```
-
 # Belgium
 
 Those coordinates came from <https://openlayers.org/en/latest/examples/canvas-tiles.html>. Be aware that to calculate the `y` for a standard XYZ tile coordinate, use `-y - 1`.
@@ -39,3 +21,25 @@ render_list -m osmbe -a -z 18 -Z 18 -x 132516 -X 136019 -y 86599 -Y 89831 -s /va
 ```
 
 Just replace `osmbe` by `osmbe-fr`, `osmbe-nl` or `osmbe-de` to render localized baselayer.
+
+---
+
+# Usage
+
+```
+Usage: render_list [OPTION] ...
+ -a, --all render all tiles in given zoom level range instead of reading from STDIN
+ -f, --force render tiles even if they seem current
+ -m, --map=MAP render tiles in this map (defaults to 'default')
+ -l, --max-load=LOAD sleep if load is this high (defaults to 5)
+ -s, --socket=SOCKET unix domain socket name for contacting renderd
+ -n, --num-threads=N the number of parallel request threads (default 1)
+ -t, --tile-dir tile cache directory (defaults to '/var/lib/mod_tile')
+ -z, --min-zoom=ZOOM filter input to only render tiles greater or equal to this zoom level (default is 0)
+ -Z, --max-zoom=ZOOM filter input to only render tiles less than or equal to this zoom level (default is 18)
+
+ -x, --min-x=X minimum X tile coordinate
+ -X, --max-x=X maximum X tile coordinate
+ -y, --min-y=Y minimum Y tile coordinate
+ -Y, --max-y=Y maximum Y tile coordinate
+```
