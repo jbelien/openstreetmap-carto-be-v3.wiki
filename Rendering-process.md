@@ -42,4 +42,6 @@ render_list -m osmbe -n 8 -a -z 15 -Z 15 -x  16564 -X  17002 -y 10824 -Y 11228 -
 render_list -m osmbe -n 8 -a -z 16 -Z 16 -x  33129 -X  34004 -y 21649 -Y 22457 -s /var/run/renderd/renderd.sock
 render_list -m osmbe -n 8 -a -z 17 -Z 17 -x  66258 -X  68009 -y 43299 -Y 44915 -s /var/run/renderd/renderd.sock
 render_list -m osmbe -n 8 -a -z 18 -Z 18 -x 132516 -X 136019 -y 86599 -Y 89831 -s /var/run/renderd/renderd.sock
+
+rsync -avz --delete /var/lib/mod_tile/osmbe/ ubuntu@54.38.71.178:/mnt/osmbe/
 ```
