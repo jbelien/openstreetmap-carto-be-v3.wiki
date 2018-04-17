@@ -144,13 +144,12 @@ Add following to file `/usr/local/etc/renderd.conf` :
 
 To render `osmbe` :
 
-   sh openstreetmap-carto-be/scripts/render/process.sh
+    sh openstreetmap-carto-be/scripts/render/process.sh
 
 To render `osmbe-fr` :
 
-   sh openstreetmap-carto-be/scripts/render/process.sh fr
+    sh openstreetmap-carto-be/scripts/render/process.sh fr
 
 To render `osmbe-nl` :
 
-   sh openstreetmap-carto-be/scripts/render/process.sh nl
-
+    sh openstreetmap-carto-be/scripts/render/process.sh nl
