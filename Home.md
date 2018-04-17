@@ -8,10 +8,6 @@
 
 * [Pre-Rendering for Belgium with `render_list`](https://github.com/jbelien/openstreetmap-carto-be/wiki/Rendering)
 
-## Live update
-
-* [Live update with `osmosis`, `osm2pgsql`, and `render_expired`](https://github.com/jbelien/openstreetmap-carto-be/wiki/Live-update)
-
 ## Tile Usage Policy
 
 * [English](https://github.com/jbelien/openstreetmap-carto-be/wiki/Tile-Usage-Policy)
@@ -28,3 +24,8 @@
 ### _Installation v3_
 
 * [_Ubuntu 16.04_](https://github.com/jbelien/openstreetmap-carto-be/wiki/Installation-(Ubuntu-16.04))
+
+### Live update (test)
+
+* [Live update with `osmosis`, `osm2pgsql`, and `render_expired`](https://github.com/jbelien/openstreetmap-carto-be/wiki/Live-update)
+
