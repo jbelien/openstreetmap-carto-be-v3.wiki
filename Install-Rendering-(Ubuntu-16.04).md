@@ -153,3 +153,5 @@ To render `osmbe-fr` :
 To render `osmbe-nl` :
 
     sh openstreetmap-carto-be/scripts/render/process.sh nl
+
+If you want to know in details what will happen, check https://github.com/jbelien/openstreetmap-carto-be/blob/master/scripts/render/process.sh !
