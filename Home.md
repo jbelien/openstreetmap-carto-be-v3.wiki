@@ -2,7 +2,7 @@
 
 ## Installation
 
-* [Ubuntu 17.04](https://github.com/jbelien/openstreetmap-carto-be/wiki/Installation-(Ubuntu-17.04))
+
 
 ## Rendering
 
@@ -22,9 +22,10 @@
 
 ## _Archives_
 
-### _Installation v3_
+### _Installation_
 
 * [_Ubuntu 16.04_](https://github.com/jbelien/openstreetmap-carto-be/wiki/Installation-(Ubuntu-16.04))
+* [_Ubuntu 17.04_](https://github.com/jbelien/openstreetmap-carto-be/wiki/Installation-(Ubuntu-17.04))
 
 ### Live update (test)
 
