@@ -133,3 +133,24 @@ Add following to file `/usr/local/etc/renderd.conf` :
 
     sudo a2enmod tile
     sudo service apache2 restart
+
+# Render
+
+## Clone `openstreetmap-carto-be` repository
+
+    git clone git://github.com/jbelien/openstreetmap-carto-be.git
+
+## Run the render process
+
+To render `osmbe` :
+
+   sh openstreetmap-carto-be/scripts/render/process.sh
+
+To render `osmbe-fr` :
+
+   sh openstreetmap-carto-be/scripts/render/process.sh fr
+
+To render `osmbe-nl` :
+
+   sh openstreetmap-carto-be/scripts/render/process.sh nl
+
