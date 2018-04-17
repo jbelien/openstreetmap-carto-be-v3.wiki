@@ -1,13 +1,11 @@
-# Install a tileserver on Ubuntu 16.04
-
 The purpose to this server is to stream pre-rendered tiles. The tiles for https://tile.osm.be/ are rendered on [another server](https://github.com/jbelien/openstreetmap-carto-be/wiki/Install-Rendering-(Ubuntu-16.04)).
 
-## Requirements
+# Requirements
 
 * Server with at least 4Go RAM
 * Ubuntu 16.04 (obviously)
 
-## Update operating system
+# Update operating system
 
 Just to be sure everything is up to date :
 
@@ -18,7 +16,7 @@ And restart your server :
 
     sudo reboot
 
-## Mount external drives
+# Mount external drives
 
 For https://tile.osm.be/ case, I use external drives to host the tiles. You can probably skip this step !
 
@@ -61,16 +59,16 @@ For https://tile.osm.be/ case, I use external drives to host the tiles. You can 
 
         sudo reboot
 
-## Install
+# Install
 
-### Install required softwares and libraries
+## Install required softwares and libraries
 
     sudo apt-get install git build-essential autoconf \
                          apache2 apache2-dev \
                          libtool libmapnik-dev \
                          munin
 
-### Install `mod_tile`
+## Install `mod_tile`
 
     sudo mkdir /var/lib/mod_tile
     sudo chown $USER /var/lib/mod_tile
@@ -84,7 +82,7 @@ For https://tile.osm.be/ case, I use external drives to host the tiles. You can 
     sudo make install-mod_tile
     sudo ldconfig
 
-### Create `mod_tile` module for Apache
+## Create `mod_tile` module for Apache
 
 Create `/etc/apache2/mods-available/tile.load` file :
 
@@ -101,7 +99,7 @@ Create `/etc/apache2/mods-available/tile.conf` file :
 >        ModTileMissingRequestTimeout 30
 >     </IfModule>
 
-### Update `mod_tile` configuration file :
+## Update `mod_tile` configuration file :
 
 Add following to file `/usr/local/etc/renderd.conf` :
 
@@ -132,7 +130,7 @@ Add following to file `/usr/local/etc/renderd.conf` :
 >     MAXZOOM=20
 >     CORS=*
 
-### Enable `mod_tile` :
+## Enable `mod_tile` :
 
     sudo a2enmod tile
     sudo service apache2 restart
