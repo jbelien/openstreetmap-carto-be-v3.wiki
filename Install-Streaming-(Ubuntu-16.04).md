@@ -1,6 +1,6 @@
 # Install a tileserver on Ubuntu 16.04
 
-**The purpose to this server is to streaming pre-rendered tiles.**
+The purpose to this server is to stream pre-rendered tiles. The tiles for https://tile.osm.be/ are rendered on [another server](https://github.com/jbelien/openstreetmap-carto-be/wiki/Install-Rendering-(Ubuntu-16.04)).
 
 ## Requirements
 
