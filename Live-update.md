@@ -1,3 +1,5 @@
+> **Warning:** These instructions were written for testing purpose. **Do not use in production !**  
+
 # Install
 
 ## Java
