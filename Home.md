@@ -2,7 +2,8 @@
 
 ## Installation
 
-
+* Streaming server : Ubuntu 16.04
+* Rendering server : Ubuntu 16.04
 
 ## Rendering
 
