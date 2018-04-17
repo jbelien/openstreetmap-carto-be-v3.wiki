@@ -27,7 +27,7 @@
 * [_Ubuntu 16.04_](https://github.com/jbelien/openstreetmap-carto-be/wiki/Installation-(Ubuntu-16.04))
 * [_Ubuntu 17.04_](https://github.com/jbelien/openstreetmap-carto-be/wiki/Installation-(Ubuntu-17.04))
 
-### Live update (test)
+### _Live update (test)_
 
-* [Live update with `osmosis`, `osm2pgsql`, and `render_expired`](https://github.com/jbelien/openstreetmap-carto-be/wiki/Live-update)
+* [_Live update with `osmosis`, `osm2pgsql`, and `render_expired`_](https://github.com/jbelien/openstreetmap-carto-be/wiki/Live-update)
 
