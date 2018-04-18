@@ -169,6 +169,6 @@ If you want to know in details what will happen, check https://github.com/jbelie
   - **Level 13** : 100.66 seconds (76.30 tiles/s)
   - **Level 14** : 157.79 seconds (186.58 tiles/s)
   - **Level 15** : 413.30 seconds (284.93 tiles/s)
-  - **Level 16** : 
+  - **Level 16** : 1257.73 seconds (374.52 tiles/s)
   - **Level 17** : 
   - **Level 18** : 
