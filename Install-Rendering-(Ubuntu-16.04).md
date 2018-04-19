@@ -140,6 +140,10 @@ Add following to file `/usr/local/etc/renderd.conf` :
 
     git clone git://github.com/jbelien/openstreetmap-carto-be.git
 
+## Clone `render_list_geo.pl` repository
+
+    git clone git://github.com/alx77/render_list_geo.pl.git
+
 ## Run the render process
 
 To render `osmbe` :
