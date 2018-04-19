@@ -108,7 +108,7 @@ Add following to file `/usr/local/etc/renderd.conf` :
 >     XML=/home/ubuntu/src/openstreetmap-carto-be/mapnik.xml
 >     HOST=localhost
 >     TILESIZE=256
->     MAXZOOM=20
+>     MAXZOOM=18
 >     CORS=*
 >
 >     [osmbe-fr]
@@ -117,7 +117,7 @@ Add following to file `/usr/local/etc/renderd.conf` :
 >     XML=/home/ubuntu/src/openstreetmap-carto-be/mapnik-fr.xml
 >     HOST=localhost
 >     TILESIZE=256
->     MAXZOOM=20
+>     MAXZOOM=18
 >     CORS=*
 >
 >     [osmbe-nl]
@@ -126,7 +126,7 @@ Add following to file `/usr/local/etc/renderd.conf` :
 >     XML=/home/ubuntu/src/openstreetmap-carto-be/mapnik-nl.xml
 >     HOST=localhost
 >     TILESIZE=256
->     MAXZOOM=20
+>     MAXZOOM=18
 >     CORS=*
 
 ### Enable `mod_tile` :
