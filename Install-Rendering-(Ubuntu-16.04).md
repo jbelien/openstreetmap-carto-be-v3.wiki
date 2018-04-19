@@ -3,7 +3,7 @@ The purpose to this server is to render tiles. The tiles for https://tile.osm.be
 # Requirements
 
 * Server with at least 30Go RAM
-* Server with at least 8 CPU or vCPU
+* Server with at least 8 (v)CPU
 * Ubuntu 16.04 (obviously)
 
 # Update operating system
