@@ -177,4 +177,4 @@ Test done on 2018-04-20.
   - **Level 15** : Rendered 117760 tiles in 198.16 seconds (594.26 tiles/s)
   - **Level 16** : Rendered 471040 tiles in 591.69 seconds (796.10 tiles/s)
   - **Level 17** : Rendered 1850496 tiles in 2036.63 seconds (908.61 tiles/s)
-  - **Level 18** : 
+  - **Level 18** : Rendered 7381760 tiles in 7343.25 seconds (1005.24 tiles/s)
