@@ -174,5 +174,5 @@ If you want to know in details what will happen, check https://github.com/jbelie
   - **Level 14** : 
   - **Level 15** : 
   - **Level 16** : Rendered 471040 tiles in 591.69 seconds (796.10 tiles/s)
-  - **Level 17** : 
+  - **Level 17** : Rendered 1850496 tiles in 2036.63 seconds (908.61 tiles/s)
   - **Level 18** : 
