@@ -162,14 +162,16 @@ If you want to know in details what will happen, check https://github.com/jbelie
 
 # Timing (30GB RAM - 8 vCPU)
 
+Test done on 2018-04-20.
+
 - **Import to PostgreSQL :** 728 seconds
 - **Rendering :**
-  - **Levels 0-7** : 45.37 seconds (485.23 tiles/s) - Whole World
-  - **Level 8** :  - Belgium only
-  - **Level 9** : 
-  - **Level 10** : 
-  - **Level 11** : 
-  - **Level 12** : 
+  - **Levels 0-7** : Rendered 22016 tiles in 24.41 seconds (901.83 tiles/s) - Whole World
+  - **Level 8** : Rendered 64 tiles in 10.40 seconds (6.15 tiles/s) - Belgium only
+  - **Level 9** : Rendered 128 tiles in 13.99 seconds (9.15 tiles/s)
+  - **Level 10** : Rendered 384 tiles in 56.52 seconds (6.79 tiles/s)
+  - **Level 11** : Rendered 768 tiles in 37.82 seconds (20.31 tiles/s)
+  - **Level 12** : Rendered 2240 tiles in 36.70 seconds (61.04 tiles/s)
   - **Level 13** : 
   - **Level 14** : 
   - **Level 15** : 
