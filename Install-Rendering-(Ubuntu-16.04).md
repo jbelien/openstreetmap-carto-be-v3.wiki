@@ -165,14 +165,14 @@ If you want to know in details what will happen, check https://github.com/jbelie
 - **Import to PostgreSQL :** 728 seconds
 - **Rendering :**
   - **Levels 0-7** : 45.37 seconds (485.23 tiles/s) - Whole World
-  - **Level 8** : 11.99 seconds (5.34 tiles/s) - Belgium only
-  - **Level 9** : 16.53 seconds (7.74 tiles/s)
-  - **Level 10** : 51.73 seconds (7.42 tiles/s)
-  - **Level 11** : 36.17 seconds (21.23 tiles/s)
-  - **Level 12** : 52.46 seconds (42.70 tiles/s)
-  - **Level 13** : 100.66 seconds (76.30 tiles/s)
-  - **Level 14** : 157.79 seconds (186.58 tiles/s)
-  - **Level 15** : 413.30 seconds (284.93 tiles/s)
-  - **Level 16** : 1257.73 seconds (374.52 tiles/s)
+  - **Level 8** :  - Belgium only
+  - **Level 9** : 
+  - **Level 10** : 
+  - **Level 11** : 
+  - **Level 12** : 
+  - **Level 13** : 
+  - **Level 14** : 
+  - **Level 15** : 
+  - **Level 16** : Rendered 471040 tiles in 591.69 seconds (796.10 tiles/s)
   - **Level 17** : 
   - **Level 18** : 
