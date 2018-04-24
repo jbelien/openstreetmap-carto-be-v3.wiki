@@ -35,7 +35,7 @@ bin/osmosis --rbf luxembourg-latest.osm.pbf --rbf netherlands-latest.osm.pbf --r
 bin/osmosis --rbf champagne-ardenne-latest.osm.pbf --rbf lorraine-latest.osm.pbf --rbf nord-pas-de-calais-latest.osm.pbf --rbf picardie-latest.osm.pbf --merge --merge --merge --wb france-merged.osm.pbf
 bin/osmosis --rbf nordrhein-westfalen-latest.osm.pbf --rbf rheinland-latest.osm.pbf --merge --wb germany-merged.osm.pbf
 
-bin/osmosis --rbf france-latest.osm.pbf --rbf germany-latest.osm.pbf --rbf benelux-latest.osm.pbf --merge --merge --wb merged.osm.pbf
+bin/osmosis --rbf france-merged.osm.pbf --rbf germany-merged.osm.pbf --rbf benelux-merged.osm.pbf --merge --merge --wb merged.osm.pbf
 ```
 
 # Import
