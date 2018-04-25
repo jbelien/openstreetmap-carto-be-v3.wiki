@@ -188,7 +188,7 @@ Test done on 2018-04-25 for `osmbe` rendering.
 - **Import to PostgreSQL :** 5995 seconds
 - **Rendering :**
   - **Levels 0-7** : Rendered 22016 tiles in 47.04 seconds (468.04 tiles/s) - Whole World
-  - **Level 8** :  - Belgium only
+  - **Level 8** : Rendered 64 tiles in 50.14 seconds (1.28 tiles/s) - Belgium only
   - **Level 9** : 
   - **Level 10** : 
   - **Level 11** : 
