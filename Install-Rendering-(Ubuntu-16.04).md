@@ -191,8 +191,8 @@ Test done on 2018-04-25 for `osmbe` rendering.
   - **Level 8** : Rendered 64 tiles in 50.14 seconds (1.28 tiles/s) - Belgium only
   - **Level 9** : Rendered 128 tiles in 39.01 seconds (3.28 tiles/s)
   - **Level 10** : Rendered 384 tiles in 203.99 seconds (1.88 tiles/s)
-  - **Level 11** : 
-  - **Level 12** : 
+  - **Level 11** : Rendered 768 tiles in 123.30 seconds (6.23 tiles/s)
+  - **Level 12** : Rendered 2240 tiles in 71.15 seconds (31.48 tiles/s)
   - **Level 13** : 
   - **Level 14** : 
   - **Level 15** : 
