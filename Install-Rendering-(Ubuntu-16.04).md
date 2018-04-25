@@ -197,5 +197,5 @@ Test done on 2018-04-25 for `osmbe` rendering.
   - **Level 14** : Rendered 29440 tiles in 137.80 seconds (213.64 tiles/s)
   - **Level 15** : Rendered 117760 tiles in 308.39 seconds (381.86 tiles/s)
   - **Level 16** : Rendered 471040 tiles in 770.40 seconds (611.43 tiles/s)
-  - **Level 17** : 
+  - **Level 17** : Rendered 1850496 tiles in 2431.56 seconds (761.03 tiles/s)
   - **Level 18** : 
