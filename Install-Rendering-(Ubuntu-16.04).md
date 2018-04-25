@@ -162,7 +162,9 @@ If you want to know in details what will happen, check https://github.com/jbelie
 
 # Timing (30GB RAM - 8 vCPU)
 
-Test done on 2018-04-20.
+## Belgium
+
+Test done on 2018-04-20 for `osmbe` rendering.
 
 - **Import to PostgreSQL :** 728 seconds
 - **Rendering :**
@@ -178,3 +180,22 @@ Test done on 2018-04-20.
   - **Level 16** : Rendered 471040 tiles in 591.69 seconds (796.10 tiles/s)
   - **Level 17** : Rendered 1850496 tiles in 2036.63 seconds (908.61 tiles/s)
   - **Level 18** : Rendered 7381760 tiles in 7343.25 seconds (1005.24 tiles/s)
+
+## Belgium and surroundings
+
+Test done on 2018-04-25 for `osmbe` rendering.
+
+- **Import to PostgreSQL :** 5995 seconds
+- **Rendering :**
+  - **Levels 0-7** :  - Whole World
+  - **Level 8** :  - Belgium only
+  - **Level 9** : 
+  - **Level 10** : 
+  - **Level 11** : 
+  - **Level 12** : 
+  - **Level 13** : 
+  - **Level 14** : 
+  - **Level 15** : 
+  - **Level 16** : 
+  - **Level 17** : 
+  - **Level 18** : 
