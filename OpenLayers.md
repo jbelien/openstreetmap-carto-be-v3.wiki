@@ -12,7 +12,6 @@ Click [here](https://gist.run/?id=73075d6f4583510e4d227921764dddc5) to see it wo
       layers: [
         new ol.layer.Tile({
           source: new ol.source.OSM({
-            // Use `osmbe-fr` or `osmbe-nl` instead of `osmbe` if you want unilingual version of the baselayer.
             url: "https://tile.openstreetmap.be/osmbe/{z}/{x}/{y}.png",
             attributions: [ ol.source.OSM.ATTRIBUTION, "Tiles courtesy of <a href=\"https://geo6.be/\">GEO-6</a>" ],
             maxZoom: 18
