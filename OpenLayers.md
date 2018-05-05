@@ -1,4 +1,8 @@
-# osmbe
+# Example
+
+Click [here](https://gist.run/?id=73075d6f4583510e4d227921764dddc5) to see it working.
+
+# Code
 
     var attribution = new ol.control.Attribution({
       collapsible: false
