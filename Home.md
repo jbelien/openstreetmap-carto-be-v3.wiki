@@ -23,7 +23,7 @@
 
 ## _Archives_
 
-### _Installation_
+### _Install_
 
 * [_Ubuntu 16.04_](https://github.com/jbelien/openstreetmap-carto-be/wiki/Installation-(Ubuntu-16.04)-%5BARCHIVED%5D)
 * [_Ubuntu 17.04_](https://github.com/jbelien/openstreetmap-carto-be/wiki/Installation-(Ubuntu-17.04)-%5BARCHIVED%5D)
