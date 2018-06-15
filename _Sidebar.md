@@ -1,6 +1,8 @@
 **Install**
-- [Streaming server : Ubuntu 16.04](https://github.com/jbelien/openstreetmap-carto-be/wiki/Install-Streaming-(Ubuntu-16.04))
-- [Rendering server : Ubuntu 16.04](https://github.com/jbelien/openstreetmap-carto-be/wiki/Install-Rendering-(Ubuntu-16.04))
+- [Streaming server :  
+Ubuntu 16.04](https://github.com/jbelien/openstreetmap-carto-be/wiki/Install-Streaming-(Ubuntu-16.04))
+- [Rendering server :  
+Ubuntu 16.04](https://github.com/jbelien/openstreetmap-carto-be/wiki/Install-Rendering-(Ubuntu-16.04))
 
 **Tile Usage Policy**
 
