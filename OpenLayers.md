@@ -26,4 +26,4 @@ Click [here](https://gist.run/?id=73075d6f4583510e4d227921764dddc5) to see it wo
       })
     });
 
-Just replace `osmbe` by `osmbe-fr`, `osmbe-nl` or `osmbe-de` to render localized baselayer.
+Just replace `osmbe` by `osmbe-fr` or `osmbe-nl` to render localized baselayer.
