@@ -10,4 +10,4 @@ Click [here](https://gist.run/?id=043c678a0d857d4d3f37c78aee48588a) to see it wo
       maxZoom: 18,
     }).addTo(mymap);
 
-Just replace `osmbe` by `osmbe-fr`, `osmbe-nl` or `osmbe-de` to render localized baselayer.
+Just replace `osmbe` by `osmbe-fr` or `osmbe-nl` to render localized baselayer.
