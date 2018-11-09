@@ -122,6 +122,12 @@ Add following to file `/usr/local/etc/renderd.conf` :
     sudo a2enmod tile
     sudo service apache2 restart
 
+# Enable connection to database
+
+Make sure the IP address of the database server is correct in `project.mml` !
+
+You will need to use `~/.pgpass` file to define the password to connect to PostgreSQL : <https://www.postgresql.org/docs/current/libpq-pgpass.html>.
+
 # Render
 
 ## Clone `openstreetmap-carto-be` repository
