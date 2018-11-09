@@ -35,24 +35,11 @@ And restart your server :
                          libmapnik-dev mapnik-utils python-mapnik \
                          python-yaml
 
-## Install PostgreSQL & PostGIS
-
-    sudo add-apt-repository 'deb http://apt.postgresql.org/pub/repos/apt/ xenial-pgdg main'
-    wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
-    sudo apt-get update
-    sudo apt-get install -y postgresql-10 postgresql-10-postgis-2.4
-
 ## Install NodeJS & CartoCSS (Mapnik Stylesheet Compiler)
 
     curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
     sudo apt-get install -y nodejs
     sudo npm install -g carto
-
-## Create database
-
-    sudo -u postgres createuser -s $USER
-    createdb gis
-    psql -d gis -c 'CREATE EXTENSION postgis; CREATE EXTENSION hstore;'
 
 ## Install `osm2pgsql`
 
@@ -160,43 +147,3 @@ To render `osmbe-nl` :
     sh openstreetmap-carto-be/scripts/render/process.sh nl
 
 If you want to know in details what will happen, check https://github.com/jbelien/openstreetmap-carto-be/blob/master/scripts/render/process.sh !
-
-# Timing (30GB RAM - 8 vCPU)
-
-## Belgium
-
-Test done on 2018-04-20 for `osmbe` rendering.
-
-- **Import to PostgreSQL :** 728 seconds
-- **Rendering :**
-  - **Levels 0-7** : Rendered 22016 tiles in 24.41 seconds (901.83 tiles/s) - Whole World
-  - **Level 8** : Rendered 64 tiles in 10.40 seconds (6.15 tiles/s) - Belgium only
-  - **Level 9** : Rendered 128 tiles in 13.99 seconds (9.15 tiles/s)
-  - **Level 10** : Rendered 384 tiles in 56.52 seconds (6.79 tiles/s)
-  - **Level 11** : Rendered 768 tiles in 37.82 seconds (20.31 tiles/s)
-  - **Level 12** : Rendered 2240 tiles in 36.70 seconds (61.04 tiles/s)
-  - **Level 13** : Rendered 7680 tiles in 57.38 seconds (133.84 tiles/s)
-  - **Level 14** : Rendered 29440 tiles in 81.37 seconds (361.82 tiles/s)
-  - **Level 15** : Rendered 117760 tiles in 198.16 seconds (594.26 tiles/s)
-  - **Level 16** : Rendered 471040 tiles in 591.69 seconds (796.10 tiles/s)
-  - **Level 17** : Rendered 1850496 tiles in 2036.63 seconds (908.61 tiles/s)
-  - **Level 18** : Rendered 7381760 tiles in 7343.25 seconds (1005.24 tiles/s)
-
-## Belgium and surroundings
-
-Test done on 2018-04-25 for `osmbe` rendering.
-
-- **Import to PostgreSQL :** 5995 seconds
-- **Rendering :**
-  - **Levels 0-7** : Rendered 22016 tiles in 47.04 seconds (468.04 tiles/s) - Whole World
-  - **Level 8** : Rendered 64 tiles in 50.14 seconds (1.28 tiles/s) - Belgium only
-  - **Level 9** : Rendered 128 tiles in 39.01 seconds (3.28 tiles/s)
-  - **Level 10** : Rendered 384 tiles in 203.99 seconds (1.88 tiles/s)
-  - **Level 11** : Rendered 768 tiles in 123.30 seconds (6.23 tiles/s)
-  - **Level 12** : Rendered 2240 tiles in 71.15 seconds (31.48 tiles/s)
-  - **Level 13** : Rendered 7680 tiles in 105.70 seconds (72.66 tiles/s)
-  - **Level 14** : Rendered 29440 tiles in 137.80 seconds (213.64 tiles/s)
-  - **Level 15** : Rendered 117760 tiles in 308.39 seconds (381.86 tiles/s)
-  - **Level 16** : Rendered 471040 tiles in 770.40 seconds (611.43 tiles/s)
-  - **Level 17** : Rendered 1850496 tiles in 2431.56 seconds (761.03 tiles/s)
-  - **Level 18** : Rendered 7381760 tiles in 8632.45 seconds (855.12 tiles/s)
