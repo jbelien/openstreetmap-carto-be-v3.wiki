@@ -5,7 +5,7 @@ The tiles for https://tile.osm.be/ are streamed by [another server](https://gith
 # Requirements
 
 * Disk space :
-* Ubuntu 16.04 (obviously)
+* Debian 9 (obviously)
 
 # Update operating system
 
