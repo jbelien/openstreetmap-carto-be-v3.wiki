@@ -7,7 +7,7 @@ Based on <https://switch2osm.org/manually-building-a-tile-server-18-04-lts/>
 
 * Server with at least 30Go RAM
 * Server with at least 8 (v)CPU
-* Ubuntu 16.04 (obviously)
+* Ubuntu 18.04 (obviously)
 
 # Update operating system
 
@@ -25,42 +25,66 @@ And restart your server :
 ## Install required softwares and libraries
 
 ```shell
-sudo apt-get install build-essential git cmake autoconf
-sudo apt-get install apache2 apache2-dev munin
+sudo apt-get install build-essential git cmake autoconf protobuf-c-compiler
+sudo apt-get install apache2 apache2-dev
+sudo apt-get install munin munin-node
 sudo apt-get install libmapnik-dev mapnik-utils python-mapnik
+sudo apt-get install gdal-bin
 sudo apt-get install \
     libprotobuf-c0-dev zlib1g-dev libexpat1-dev libbz2-dev \
     libproj-dev liblua5.3-dev libboost-all-dev libpq-dev
+
+
+# sudo apt install tar unzip wget bzip2 libtool libxml2-dev libgeos-dev libgeos++-dev libfreetype6-dev libtiff5-dev libicu-dev libgdal-dev libcairo-dev libcairomm-1.0-dev libagg-dev ttf-unifont libgeotiff-epsg
 ```
 
 ## Install NodeJS & CartoCSS (Mapnik Stylesheet Compiler)
 
-    curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
-    sudo apt-get install -y nodejs
-    sudo npm install -g carto
+```shell
+sudo apt-get install npm nodejs
+sudo npm install -g carto
+```
+
+Test:
+
+```shell
+$ carto -v 
+carto 1.1.0
+```
 
 ## Install `osm2pgsql`
 
-    git clone git://github.com/openstreetmap/osm2pgsql.git
-    cd osm2pgsql
-    mkdir build && cd build
-    cmake ..
-    make
-    sudo make install
+```shell
+mkdir ~/src && cd ~/src
+git clone git://github.com/openstreetmap/osm2pgsql.git
+cd osm2pgsql
+mkdir build && cd build
+cmake ..
+make
+sudo make install
+```
 
 ## Install `mod_tile`
 
-    sudo mkdir /var/lib/mod_tile
-    sudo chown $USER /var/lib/mod_tile
+```shell
+cd ~/src
+git clone git://github.com/SomeoneElseOSM/mod_tile.git
+cd mod_tile
+./autogen.sh
+./configure
+make
+sudo make install
+sudo make install-mod_tile
+sudo ldconfig
+```
 
-    git clone git://github.com/SomeoneElseOSM/mod_tile.git
-    cd mod_tile
-    ./autogen.sh
-    ./configure
-    make
-    sudo make install
-    sudo make install-mod_tile
-    sudo ldconfig
+```shell
+sudo mkdir /var/lib/mod_tile
+sudo chown $USER /var/lib/mod_tile
+
+sudo mkdir /var/run/renderd
+sudo chown $USER /var/run/renderd
+```
 
 ### Create `mod_tile` module for Apache
 
