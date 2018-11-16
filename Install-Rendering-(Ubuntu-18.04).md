@@ -26,10 +26,10 @@ And restart your server :
 
 ```shell
 sudo apt-get install build-essential git cmake autoconf protobuf-c-compiler
-sudo apt-get install apache2 apache2-dev
-sudo apt-get install munin munin-node
 sudo apt-get install libmapnik-dev mapnik-utils python-mapnik
 sudo apt-get install gdal-bin
+sudo apt-get install apache2 apache2-dev
+sudo apt-get install fonts-noto-cjk fonts-noto-hinted fonts-noto-unhinted ttf-unifont
 sudo apt-get install \
     libprotobuf-c0-dev zlib1g-dev libexpat1-dev libbz2-dev \
     libproj-dev liblua5.3-dev libboost-all-dev libpq-dev
@@ -52,22 +52,10 @@ $ carto -v
 carto 1.1.0
 ```
 
-## Install `osm2pgsql`
-
-```shell
-mkdir ~/src && cd ~/src
-git clone git://github.com/openstreetmap/osm2pgsql.git
-cd osm2pgsql
-mkdir build && cd build
-cmake ..
-make
-sudo make install
-```
-
 ## Install `mod_tile`
 
 ```shell
-cd ~/src
+mkdir ~/src && cd ~/src
 git clone git://github.com/SomeoneElseOSM/mod_tile.git
 cd mod_tile
 ./autogen.sh
@@ -142,7 +130,7 @@ Add following to file `/usr/local/etc/renderd.conf` :
 ### Enable `mod_tile` :
 
     sudo a2enmod tile
-    sudo service apache2 restart
+    sudo systemctl restart apache2
 
 # Enable connection to database
 
@@ -154,11 +142,16 @@ You will need to use `~/.pgpass` file to define the password to connect to Postg
 
 ## Clone `openstreetmap-carto-be` repository
 
-    git clone git://github.com/jbelien/openstreetmap-carto-be.git
+```shell
+cd ~
+git clone git://github.com/jbelien/openstreetmap-carto-be.git
+```
 
 ## Clone `render_list_geo.pl` repository
 
-    git clone git://github.com/alx77/render_list_geo.pl.git
+```shell
+git clone git://github.com/alx77/render_list_geo.pl.git
+```
 
 ## Run the render process
 
