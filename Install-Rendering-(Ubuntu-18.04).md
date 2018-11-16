@@ -147,3 +147,9 @@ To render `osmbe-nl` :
     sh openstreetmap-carto-be/scripts/render/process.sh nl
 
 If you want to know in details what will happen, check https://github.com/jbelien/openstreetmap-carto-be/blob/master/scripts/render/process.sh !
+
+## Follow the process
+
+```shell
+tail -f /var/log/syslog | grep " TILE "
+```
