@@ -28,14 +28,10 @@ And restart your server :
 sudo apt-get install build-essential git cmake autoconf protobuf-c-compiler
 sudo apt-get install libmapnik-dev mapnik-utils python-mapnik
 sudo apt-get install gdal-bin
-sudo apt-get install apache2 apache2-dev
 sudo apt-get install fonts-noto-cjk fonts-noto-hinted fonts-noto-unhinted ttf-unifont
 sudo apt-get install \
     libprotobuf-c0-dev zlib1g-dev libexpat1-dev libbz2-dev \
-    libproj-dev liblua5.3-dev libboost-all-dev libpq-dev
-
-
-# sudo apt install tar unzip wget bzip2 libtool libxml2-dev libgeos-dev libgeos++-dev libfreetype6-dev libtiff5-dev libicu-dev libgdal-dev libcairo-dev libcairomm-1.0-dev libagg-dev ttf-unifont libgeotiff-epsg
+    libproj-dev liblua5.3-dev libboost-all-dev libpq-dev apache2-dev
 ```
 
 ## Install NodeJS & CartoCSS (Mapnik Stylesheet Compiler)
@@ -48,11 +44,11 @@ sudo npm install -g carto
 Test:
 
 ```shell
-$ carto -v 
+$ carto -v
 carto 1.1.0
 ```
 
-## Install `mod_tile`
+## Install `renderd`
 
 ```shell
 mkdir ~/src && cd ~/src
@@ -62,7 +58,7 @@ cd mod_tile
 ./configure
 make
 sudo make install
-sudo make install-mod_tile
+# sudo make install-mod_tile
 sudo ldconfig
 ```
 
@@ -74,31 +70,16 @@ sudo mkdir /var/run/renderd
 sudo chown $USER /var/run/renderd
 ```
 
-### Create `mod_tile` module for Apache
-
-Create `/etc/apache2/mods-available/tile.load` file :
-
->     LoadModule tile_module /usr/lib/apache2/modules/mod_tile.so
-
-Create `/etc/apache2/mods-available/tile.conf` file :
-
->     <IfModule tile_module>
->        LoadTileConfigFile /usr/local/etc/renderd.conf
->        ModTileRenderdSocketName /var/run/renderd/renderd.sock
->        # Timeout before giving up for a tile to be rendered
->        ModTileRequestTimeout 0
->        # Timeout before giving up for a tile to be rendered that is otherwise missing
->        ModTileMissingRequestTimeout 30
->     </IfModule>
-
-### Update `mod_tile` configuration file :
+### Update `renderd` configuration file :
 
 Update needed parameters :
+
+Edit `/usr/local/etc/renderd.conf` :
 
 * **num_threads** : should match the number of (v)CPU
 * **plugins_dir** : use `mapnik-config --input-plugins` to get the directory where Mapnik plugins are stored
 
-Add following to file `/usr/local/etc/renderd.conf` :
+Add following to `/usr/local/etc/renderd.conf` :
 
 >     [osmbe]
 >     URI=/osmbe/
@@ -127,11 +108,6 @@ Add following to file `/usr/local/etc/renderd.conf` :
 >     MAXZOOM=18
 >     CORS=*
 
-### Enable `mod_tile` :
-
-    sudo a2enmod tile
-    sudo systemctl restart apache2
-
 # Enable connection to database
 
 Make sure the IP address of the database server is correct in `project.mml` !
@@ -143,13 +119,14 @@ You will need to use `~/.pgpass` file to define the password to connect to Postg
 ## Clone `openstreetmap-carto-be` repository
 
 ```shell
-cd ~
+cd ~/src
 git clone git://github.com/jbelien/openstreetmap-carto-be.git
 ```
 
 ## Clone `render_list_geo.pl` repository
 
 ```shell
+cd ~/src
 git clone git://github.com/alx77/render_list_geo.pl.git
 ```
 
