@@ -136,15 +136,15 @@ First, give access to the database for the rendering server IP address (`/etc/po
 
 To render `osmbe` :
 
-    sh ~/openstreetmap-carto-be/scripts/render/process.sh
+    sh ~/src/openstreetmap-carto-be/scripts/render/process.sh
 
 To render `osmbe-fr` :
 
-    sh ~/openstreetmap-carto-be/scripts/render/process.sh fr
+    sh ~/src/openstreetmap-carto-be/scripts/render/process.sh fr
 
 To render `osmbe-nl` :
 
-    sh ~/openstreetmap-carto-be/scripts/render/process.sh nl
+    sh ~/src/openstreetmap-carto-be/scripts/render/process.sh nl
 
 If you want to know in details what will happen, check https://github.com/jbelien/openstreetmap-carto-be/blob/master/scripts/render/process.sh !
 
