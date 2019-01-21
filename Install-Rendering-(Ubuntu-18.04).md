@@ -28,6 +28,7 @@ And restart your server :
 sudo apt-get install build-essential git cmake autoconf protobuf-c-compiler
 sudo apt-get install libmapnik-dev mapnik-utils python-mapnik
 sudo apt-get install gdal-bin
+sudo apt-get install apache2
 sudo apt-get install fonts-noto-cjk fonts-noto-hinted fonts-noto-unhinted ttf-unifont
 sudo apt-get install \
     libprotobuf-c0-dev zlib1g-dev libexpat1-dev libbz2-dev \
@@ -58,7 +59,7 @@ cd mod_tile
 ./configure
 make
 sudo make install
-# sudo make install-mod_tile
+sudo make install-mod_tile
 sudo ldconfig
 ```
 
@@ -68,6 +69,29 @@ sudo chown $USER /var/lib/mod_tile
 
 sudo mkdir /var/run/renderd
 sudo chown $USER /var/run/renderd
+```
+
+### Update Apache configuration :
+
+Create `/etc/apache2/conf-available/mod_tile.conf` :
+
+>     LoadModule tile_module /usr/lib/apache2/modules/mod_tile.so
+
+Edit `/etc/apache2/sites-available/000-default.conf` :
+
+>     LoadTileConfigFile /usr/local/etc/renderd.conf
+>     ModTileRenderdSocketName /var/run/renderd/renderd.sock
+>     # Timeout before giving up for a tile to be rendered
+>     ModTileRequestTimeout 0
+>     # Timeout before giving up for a tile to be rendered that is otherwise missing
+>     ModTileMissingRequestTimeout 30
+
+Enable `mod_tile` and restart :
+
+```shell
+sudo a2enconf mod_tile
+sudo service apache2 reload
+sudo service apache2 reload
 ```
 
 ### Update `renderd` configuration file :
