@@ -89,7 +89,7 @@ Edit `/etc/apache2/sites-available/000-default.conf` :
 Enable `mod_tile` and restart :
 
 ```shell
-sudo a2enconf mod_tile
+sudo a2enmod mod_tile
 sudo service apache2 reload
 sudo service apache2 reload
 ```
