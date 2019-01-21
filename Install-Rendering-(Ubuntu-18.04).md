@@ -84,7 +84,7 @@ Edit `/etc/apache2/sites-available/000-default.conf` :
 >     # Timeout before giving up for a tile to be rendered
 >     ModTileRequestTimeout 0
 >     # Timeout before giving up for a tile to be rendered that is otherwise missing
->     ModTileMissingRequestTimeout 30
+>     ModTileMissingRequestTimeout 300
 
 Enable `mod_tile` and restart :
 
