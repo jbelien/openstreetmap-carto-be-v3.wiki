@@ -73,7 +73,7 @@ sudo chown $USER /var/run/renderd
 
 ### Update Apache configuration :
 
-Create `/etc/apache2/conf-available/mod_tile.conf` :
+Create `/etc/apache2/mods-available/mod_tile.load` :
 
 >     LoadModule tile_module /usr/lib/apache2/modules/mod_tile.so
 
