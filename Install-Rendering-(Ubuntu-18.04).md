@@ -156,7 +156,7 @@ git clone git://github.com/alx77/render_list_geo.pl.git
 
 ## Run the render process
 
-First, give access to the database for the rendering server IP address (`/etc/postgresql/9.6/main/pg_hba.conf`).
+**First, give access to the database for the rendering server IP address (`/etc/postgresql/9.6/main/pg_hba.conf`).**
 
 To render `osmbe` :
 
