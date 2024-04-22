@@ -10,6 +10,10 @@
 * [OpenLayers](https://github.com/jbelien/openstreetmap-carto-be/wiki/OpenLayers)
 * [Leaflet](https://github.com/jbelien/openstreetmap-carto-be/wiki/Leaflet)
 
+## Setup
+
+* [Setup](https://github.com/osmbe/openstreetmap-carto-be/wiki/TileServer-setup)
+
 ---
 
 ## _Archives_
