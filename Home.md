@@ -1,15 +1,5 @@
 # Table of content
 
-## Install
-
-* [Database server : Debian 9](https://github.com/jbelien/openstreetmap-carto-be/wiki/Install-Database-(Debian-9))
-* [Rendering server : Ubuntu 18.04](https://github.com/jbelien/openstreetmap-carto-be/wiki/Install-Rendering-(Ubuntu-18.04))
-* [Streaming server : Ubuntu 16.04](https://github.com/jbelien/openstreetmap-carto-be/wiki/Install-Streaming-(Ubuntu-16.04))
-
-## Rendering
-
-* See [`scripts/render`](https://github.com/jbelien/openstreetmap-carto-be/tree/master/scripts/render) for the full rendering process used by <https://tiles.openstreetmap.be/>.
-
 ## Tile Usage Policy
 
 * [English](https://github.com/jbelien/openstreetmap-carto-be/wiki/Tile-Usage-Policy)
@@ -26,9 +16,16 @@
 
 ### _Install_
 
+* [_Database server : Debian 9_](https://github.com/jbelien/openstreetmap-carto-be/wiki/Install-Database-(Debian-9))
+* [_Rendering server : Ubuntu 18.04_](https://github.com/jbelien/openstreetmap-carto-be/wiki/Install-Rendering-(Ubuntu-18.04))
+* [_Streaming server : Ubuntu 16.04_](https://github.com/jbelien/openstreetmap-carto-be/wiki/Install-Streaming-(Ubuntu-16.04))
 * [_Ubuntu 16.04_](https://github.com/jbelien/openstreetmap-carto-be/wiki/Installation-(Ubuntu-16.04)-%5BARCHIVED%5D)
 * [_Ubuntu 17.04_](https://github.com/jbelien/openstreetmap-carto-be/wiki/Installation-(Ubuntu-17.04)-%5BARCHIVED%5D)
 * [_Install Rendering (Ubuntu 16.04)_](https://github.com/jbelien/openstreetmap-carto-be/wiki/Install-Rendering-(Ubuntu-16.04)-%5BARCHIVED%5D)
+
+## _Rendering_
+
+* _See [`scripts/render`](https://github.com/jbelien/openstreetmap-carto-be/tree/master/scripts/render) for the full rendering process used by <https://tiles.openstreetmap.be/>._
 
 ### _Live update (test)_
 
